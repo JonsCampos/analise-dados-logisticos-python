@@ -8,9 +8,23 @@ Baixa agilidade na visualização e interpretação dos dados logísticos, o que
 
 ## Análises
 
-1. **Perfil de compra:** frequência de pedidos x quantidade média por pedido.
-2. **Pareto:** quantidade de itens por cliente.
-3. **Fábrica de origem:** quantidade de registros da base por fábrica, para cada cliente.
+### 1. Perfil de compra
+
+Frequência de pedidos x quantidade média por pedido. Os clientes destacados são ordenados pela frequência, com a quantidade média como critério de desempate.
+
+![Frequência de pedidos x quantidade média por pedido](imagens/perfil-clientes.png)
+
+### 2. Pareto
+
+Quantidade de itens por cliente. Na base, 9 dos 22 clientes (41%) concentram cerca de 85% dos itens.
+
+![Gráfico de Pareto](imagens/pareto.png)
+
+### 3. Fábrica de origem
+
+Quantidade de registros da base por fábrica, para cada cliente.
+
+![Registros por fábrica de origem e cliente](imagens/fabrica-origem.png)
 
 O notebook também verifica valores ausentes e duplicados, converte as datas e gera um mapa de correlação das colunas numéricas.
 
@@ -24,6 +38,9 @@ Python, Pandas, Matplotlib, Seaborn, openpyxl e Google Colab. O NumPy é importa
 ├── Projeto_Big_Data.ipynb
 ├── dados/
 │   └── Base Trabalho.xlsx
+├── docs/
+│   └── relatorio-analise-dados.pdf
+├── imagens/
 └── README.md
 ```
 
@@ -39,6 +56,12 @@ python -m notebook Projeto_Big_Data.ipynb
 ```
 
 **No Google Colab:** abra o notebook, envie o arquivo `dados/Base Trabalho.xlsx` pelo painel **Arquivos** e execute as células em ordem.
+
+## Documentação
+
+[Relatório do projeto](docs/relatorio-analise-dados.pdf): versão pública, sem matrículas, idades, classe social e links de compartilhamento.
+
+O relatório informa que cerca de 20% dos clientes representam 80% dos itens. Na base deste repositório, a proporção é a indicada na análise de Pareto acima.
 
 ## Equipe
 
